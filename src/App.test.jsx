@@ -31,7 +31,7 @@ vi.mock('./services/bookings', () => ({
   getUserBookings: vi.fn().mockResolvedValue([]),
   getBookingsForCar: vi.fn().mockResolvedValue([]),
   getAllBookings: vi.fn().mockResolvedValue([]),
-   getAllContacts: vi.fn().mockResolvedValue({}),
+  getAllContacts: vi.fn().mockResolvedValue({}),
   createBooking: vi.fn(),
   cancelBooking: vi.fn(),
   setBookingStatus: vi.fn(),
@@ -39,8 +39,18 @@ vi.mock('./services/bookings', () => ({
   markBookingUnpaid: vi.fn(),
 }));
 
+vi.mock('./services/serviceRequests', () => ({
+  createServiceRequest: vi.fn(),
+  getAllServiceRequests: vi.fn().mockResolvedValue([]),
+  setServiceRequestStatus: vi.fn(),
+}));
+
 vi.mock('./services/holidays', () => ({
   getHolidays: vi.fn().mockResolvedValue([]),
+}));
+vi.mock('./services/servicePrices', () => ({
+  getServicePrices: vi.fn().mockResolvedValue({}),
+  setServicePrice: vi.fn(),
 }));
 
 const renderAt = (path) =>
@@ -73,6 +83,17 @@ describe('App routing', () => {
   it('renders the rental policy page', () => {
     renderAt('/policy');
     expect(screen.getByRole('heading', { name: 'Rental policy' })).toBeInTheDocument();
+  });
+
+  it('renders the services page', () => {
+    renderAt('/services');
+    expect(screen.getByRole('heading', { name: 'Our services' })).toBeInTheDocument();
+  });
+
+  it('renders the service request page', () => {
+    mockUser = { uid: 'u1' };
+    renderAt('/services/request');
+    expect(screen.getByRole('heading', { name: 'Request a service' })).toBeInTheDocument();
   });
 
   it('renders the cars page', async () => {
@@ -115,5 +136,10 @@ describe('App routing', () => {
   it('renders the admin manage bookings page', async () => {
     renderAt('/admin/bookings');
     expect(await screen.findByRole('heading', { name: /manage bookings/i })).toBeInTheDocument();
+  });
+
+  it('renders the admin service requests page', async () => {
+    renderAt('/admin/services');
+    expect(await screen.findByRole('heading', { name: 'Service requests' })).toBeInTheDocument();
   });
 });
