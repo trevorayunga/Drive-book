@@ -14,6 +14,9 @@ export default function Navbar() {
           <Link to="/cars" className="text-sm hover:underline">
             Cars
           </Link>
+           <Link to="/services" className="text-sm hover:underline">
+            Services
+          </Link>
           {user ? (
             <>
               <Link to="/bookings" className="text-sm hover:underline">

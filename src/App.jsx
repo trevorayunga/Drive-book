@@ -8,12 +8,16 @@ import CarDetails from './pages/CarDetails';
 import Book from './pages/Book';
 import MyBookings from './pages/MyBookings';
 import Policy from './pages/Policy';
+import Services from './pages/Services';
+import ServiceRequest from './pages/ServiceRequest';
 import AdminLogin from './pages/admin/AdminLogin';
 import Dashboard from './pages/admin/Dashboard';
 import ManageCars from './pages/admin/ManageCars';
 import ManageBookings from './pages/admin/ManageBookings';
+import ManageServiceRequests from './pages/admin/ManageServiceRequests';
 import { ProtectedRoute } from './context/AuthContext';
 import { AdminRoute } from './context/AdminRoute';
+import ManageServices from './pages/admin/ManageServices';
 
 export default function App() {
   return (
@@ -24,6 +28,15 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/policy" element={<Policy />} />
+          <Route path="/services" element={<Services />} />
+          <Route
+            path="/services/request"
+            element={
+              <ProtectedRoute>
+                <ServiceRequest />
+              </ProtectedRoute>
+            }
+          />
           <Route path="/cars" element={<Cars />} />
           <Route path="/cars/:id" element={<CarDetails />} />
           <Route
@@ -64,6 +77,22 @@ export default function App() {
             element={
               <AdminRoute>
                 <ManageBookings />
+              </AdminRoute>
+            }
+          />
+          <Route
+            path="/admin/services"
+            element={
+              <AdminRoute>
+                <ManageServiceRequests />
+              </AdminRoute>
+            }
+          />
+             <Route
+            path="/admin/prices"
+            element={
+              <AdminRoute>
+                <ManageServices />
               </AdminRoute>
             }
           />

@@ -47,6 +47,11 @@ export default function Footer() {
               <Link to="/cars" className="hover:underline">
                 Cars
               </Link>
+                <li>
+              <Link to="/services" className="hover:underline">
+                Services
+              </Link>
+            </li>
             </li>
             <li>
               <Link to="/policy" className="hover:underline">
