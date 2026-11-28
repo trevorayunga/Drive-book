@@ -57,6 +57,12 @@ export default function Dashboard() {
         <Link to="/admin/bookings" className="text-blue-600 underline">
           Manage bookings
         </Link>
+        <Link to="/admin/services" className="text-blue-600 underline">
+          Service requests
+        </Link>
+        <Link to="/admin/prices" className="text-blue-600 underline">
+          Service prices
+        </Link>
       </div>
 
       <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
