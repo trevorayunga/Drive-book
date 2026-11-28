@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react';
+import { render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { business } from '../config/business';
@@ -69,8 +69,10 @@ describe('Services page', () => {
       'airport-transfer': { amount: null, unit: 'per trip' },
     });
     renderPage();
-    await screen.findByText('Quote on request', { selector: 'article p' });
-    expect(cardOf('Airport transfers').getByText('Quote on request')).toBeInTheDocument();
+    await waitFor(() =>
+      expect(cardOf('Airport transfers').getByText('Quote on request')).toBeInTheDocument()
+    );
+    expect(cardOf('Airport transfers').queryByText(/Guide price/)).not.toBeInTheDocument();
   });
 
   it('keeps the default prices when the saved prices cannot be loaded', async () => {

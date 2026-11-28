@@ -85,9 +85,9 @@ describe('App routing', () => {
     expect(screen.getByRole('heading', { name: 'Rental policy' })).toBeInTheDocument();
   });
 
-  it('renders the services page', () => {
+   it('renders the services page', async () => {
     renderAt('/services');
-    expect(screen.getByRole('heading', { name: 'Our services' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Our services' })).toBeInTheDocument();
   });
 
   it('renders the service request page', () => {
