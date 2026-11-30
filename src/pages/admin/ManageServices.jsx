@@ -97,7 +97,7 @@ export default function ManageServices() {
 
   return (
     <section>
-      <Link to="/admin" className="text-sm text-blue-600 underline">
+      <Link to="/staff-ymca" className="text-sm text-blue-600 underline">
         Back to dashboard
       </Link>
       <h1 className="mt-2 text-2xl font-bold">Service prices</h1>

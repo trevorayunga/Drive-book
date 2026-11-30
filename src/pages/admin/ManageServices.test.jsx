@@ -36,7 +36,7 @@ describe('ManageServices', () => {
     getRequestableServices().forEach((s) => {
       expect(screen.getByLabelText(`Price for ${s.name}`)).toBeInTheDocument();
     });
-    expect(screen.getByRole('link', { name: 'Back to dashboard' })).toHaveAttribute('href', '/admin');
+    expect(screen.getByRole('link', { name: 'Back to dashboard' })).toHaveAttribute('href', '/staff-ymca');
   });
 
   it('shows the prices that are already saved', async () => {

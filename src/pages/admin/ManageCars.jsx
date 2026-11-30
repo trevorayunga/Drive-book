@@ -58,7 +58,7 @@ export default function ManageCars() {
 
   return (
     <section>
-      <Link to="/admin" className="text-sm text-blue-600 underline">
+      <Link to="/staff-ymca" className="text-sm text-blue-600 underline">
         Back to dashboard
       </Link>
       <div className="mt-2 flex items-center justify-between">

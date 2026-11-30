@@ -51,16 +51,16 @@ export default function Dashboard() {
     <section>
       <h1 className="text-2xl font-bold">Admin dashboard</h1>
       <div className="mt-4 flex gap-4 text-sm">
-        <Link to="/admin/cars" className="text-blue-600 underline">
+        <Link to="/staff-ymca/cars" className="text-blue-600 underline">
           Manage cars
         </Link>
-        <Link to="/admin/bookings" className="text-blue-600 underline">
+        <Link to="/staff-ymca/bookings" className="text-blue-600 underline">
           Manage bookings
         </Link>
-        <Link to="/admin/services" className="text-blue-600 underline">
+        <Link to="/staff-ymca/services" className="text-blue-600 underline">
           Service requests
         </Link>
-        <Link to="/admin/prices" className="text-blue-600 underline">
+        <Link to="/staff-ymca/prices" className="text-blue-600 underline">
           Service prices
         </Link>
       </div>

@@ -119,27 +119,27 @@ describe('App routing', () => {
   });
 
   it('renders the admin login page', () => {
-    renderAt('/admin/login');
+    renderAt('/staff-ymca/login');
     expect(screen.getByRole('heading', { name: /admin login/i })).toBeInTheDocument();
   });
 
   it('renders the admin dashboard', async () => {
-    renderAt('/admin');
+    renderAt('/staff-ymca');
     expect(await screen.findByRole('heading', { name: /admin dashboard/i })).toBeInTheDocument();
   });
 
   it('renders the admin manage cars page', async () => {
-    renderAt('/admin/cars');
+    renderAt('/staff-ymca/cars');
     expect(await screen.findByRole('heading', { name: /manage cars/i })).toBeInTheDocument();
   });
 
   it('renders the admin manage bookings page', async () => {
-    renderAt('/admin/bookings');
+    renderAt('/staff-ymca/bookings');
     expect(await screen.findByRole('heading', { name: /manage bookings/i })).toBeInTheDocument();
   });
 
   it('renders the admin service requests page', async () => {
-    renderAt('/admin/services');
+    renderAt('/staff-ymca/services');
     expect(await screen.findByRole('heading', { name: 'Service requests' })).toBeInTheDocument();
   });
 });

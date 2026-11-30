@@ -19,7 +19,7 @@ export function AdminRoute({ children }) {
   }, [user]);
 
   if (loading) return <p className="p-6 text-center">Checking access...</p>;
-  if (!user) return <Navigate to="/admin/login" replace />;
+  if (!user) return <Navigate to="/staff-ymca/login" replace />;
   if (checked.uid !== user.uid) return <p className="p-6 text-center">Checking access...</p>;
-  return checked.ok ? children : <Navigate to="/admin/login" replace />;
+  return checked.ok ? children : <Navigate to="/staff-ymca/login" replace />;
 }

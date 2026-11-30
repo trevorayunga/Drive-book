@@ -49,8 +49,8 @@ describe('Dashboard', () => {
 
   it('links to the manage pages', async () => {
     renderPage();
-    expect(await screen.findByRole('link', { name: 'Manage cars' })).toHaveAttribute('href', '/admin/cars');
-    expect(screen.getByRole('link', { name: 'Manage bookings' })).toHaveAttribute('href', '/admin/bookings');
+    expect(await screen.findByRole('link', { name: 'Manage cars' })).toHaveAttribute('href', '/staff-ymca/cars');
+    expect(screen.getByRole('link', { name: 'Manage bookings' })).toHaveAttribute('href', '/staff-ymca/bookings');
   });
 
   it('shows revenue for each day with a total', async () => {

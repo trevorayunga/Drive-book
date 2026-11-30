@@ -9,10 +9,10 @@ vi.mock('../../services/admin', () => ({ adminLogin: vi.fn() }));
 
 const renderPage = () =>
   render(
-    <MemoryRouter initialEntries={['/admin/login']}>
+    <MemoryRouter initialEntries={['/staff-ymca/login']}>
       <Routes>
-        <Route path="/admin/login" element={<AdminLogin />} />
-        <Route path="/admin" element={<p>Admin home</p>} />
+        <Route path="/staff-ymca/login" element={<AdminLogin />} />
+        <Route path="/staff-ymca" element={<p>Admin home</p>} />
       </Routes>
     </MemoryRouter>
   );

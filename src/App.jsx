@@ -55,9 +55,9 @@ export default function App() {
               </ProtectedRoute>
             }
           />
-          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/staff-ymca/login" element={<AdminLogin />} />
           <Route
-            path="/admin"
+            path="/staff-ymca"
             element={
               <AdminRoute>
                 <Dashboard />
@@ -65,7 +65,7 @@ export default function App() {
             }
           />
           <Route
-            path="/admin/cars"
+            path="/staff-ymca/cars"
             element={
               <AdminRoute>
                 <ManageCars />
@@ -73,7 +73,7 @@ export default function App() {
             }
           />
           <Route
-            path="/admin/bookings"
+            path="/staff-ymca/bookings"
             element={
               <AdminRoute>
                 <ManageBookings />
@@ -81,7 +81,7 @@ export default function App() {
             }
           />
           <Route
-            path="/admin/services"
+            path="/staff-ymca/services"
             element={
               <AdminRoute>
                 <ManageServiceRequests />
@@ -89,7 +89,7 @@ export default function App() {
             }
           />
              <Route
-            path="/admin/prices"
+            path="/staff-ymca/prices"
             element={
               <AdminRoute>
                 <ManageServices />

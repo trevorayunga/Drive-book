@@ -15,7 +15,7 @@ export default function AdminLogin() {
     setSubmitting(true);
     try {
       await adminLogin(email, password);
-      navigate('/admin');
+      navigate('/staff-ymca');
     } catch (err) {
       setError(
         err.message === 'not-admin'
